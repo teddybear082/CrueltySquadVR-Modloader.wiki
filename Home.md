@@ -155,6 +155,11 @@ Otherwise there are no other features I presently have planned.
 
 ***
 
+**I've never played Cruelty Squad before, how do I get all the cool stuff you showed in the video trailer like wall walking, sniper weapons and flipping gravity upside down?**
+
+Well you can earn them in the game! But I recognize the game is very difficult. See the info on the 100% save I used to test while creating the mod, which will give you all implants, weapons and levels unlocked.  More info on the main page of the mod.
+
+***
 
 **How can I support this mod?**
 
