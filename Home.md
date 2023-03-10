@@ -30,8 +30,30 @@ Decrease NPCs and draw distance in the main settings menu.
 Turn on ASW (Oculus) always on at 45 FPS, Steam Reprojection on, or if you have Virtual Desktop and Quest 2 or Pico, turn on SSW always on with 90 FPS target framerate.  If you have an index, don't use 144 hz refresh rate, people have reported issues with that.
 
 
+***
+
+
+**What's the biggest known issue or issues remaining in VR after the 1.4 beta release on March 10, 2023?  What do I do if I find new issues?**
+
+Two biggest issues are (1) random crashing, most often between levels after you have played a few and (2) no two-handed weapon handling.
+
+My next period of time here is going to be working on (1) because it's the biggest thing getting in the way of people's fun, though a lot of people are still having fun with the VR mod. It probably also stops most people from streaming or recording the mod.  If I can handle that, then I'll look at two handed someday, but there are no promises there, may never work.
+
+If you find other issues, report them under the "Issues" tab above on Github, and we will take a look!
+
 
 ***
+
+
+**My kick doesn't seem consistent? Not sure what is going on. And can I do stuff like kick jump and baton jump in VR?**
+
+The kick hit detection actually goes from where your weapon aims to give you more precision where you are kicking.  Otherwise if you wanted to kick down or up it would get very difficult in VR. So just aim your weapon where you want your kick to "hit" and it will.  The kick itself is really just an animation for visual effect.
+
+Yeah, I tried to implement as many cool things as possible in VR but didn't do the kick jump or baton jump.  I had to completely rewrite how the baton worked in VR so it actually worked with physical swinging, and the kick as above.  May look at this someday again.
+
+
+***
+
 
 **I feel like the NPCs are too dumb, and I can catch them sleeping, especially from far away or if I'm too far above or below them.**
 
@@ -43,7 +65,7 @@ This is the result of my NPC performance hack, which disables NPCs a certain dis
 
 **I feel like tapping on stuff in the main menu is too hard.**
 
-Just enable the laser pointer in the VR options menu. I don't have it on by default just because I kind of like touch based menus and if I enabled the laser people wouldn't even realize you could touch the menus probably.
+Just enable the laser pointer in the VR options menu. I don't have it on by default just because I kind of like touch-based menus and if I enabled the laser people wouldn't even realize you could touch the menus probably.
 
 
 ***
@@ -55,6 +77,7 @@ You can try but its virtually guaranteed they will not work because of conflicts
 
 However, this VR Mod DOES already incorporate DX's very important armor fix mod, which restores armor calculation functioning to the way it was likely intended to work in the base game (but was broken due to a bug).
 
+Also if you find a cool new mod you want to work in VR let me know in the issues tab and I will see if the modder will give me the code so I can put it in the VR version.
 
 ***
 
