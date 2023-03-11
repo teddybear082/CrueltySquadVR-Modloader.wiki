@@ -10,6 +10,13 @@ Yes, you can buy on steam: https://store.steampowered.com/app/1388770/Cruelty_Sq
 
 ***
 
+**How do I update if a new update releases and I already installed the VR Mod?**
+
+Download the latest release, unzip it somewhere NOT in the game files, and take just the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.
+
+***
+
+
 **Does this support custom levels created by the community?**
 
 Yes, for the most part but it is not a guarantee that a specific custom level will load or run well in VR. I've gotten about 20 so far to load and play in VR. A few have crashed when loading for some reason, likely because they use some script or file incompatible with my edits for the VR version to the base game.
@@ -33,7 +40,7 @@ Turn on ASW (Oculus) always on at 45 FPS, Steam Reprojection on, or if you have 
 ***
 
 
-**What's the biggest known issue or issues remaining in VR after the 1.4 beta release on March 10, 2023?  What do I do if I find new issues?**
+**What's the biggest known issue or issues remaining in VR after the 1.4 beta release on March 11, 2023?  What do I do if I find new issues?**
 
 Two biggest issues are (1) random crashing, most often between levels after you have played a few and (2) no two-handed weapon handling.
 
