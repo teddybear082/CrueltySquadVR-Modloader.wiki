@@ -156,7 +156,7 @@ Yes. But it's experimental.  I honestly don't play seated and get a bit motion s
 
 **My VR specific options don't seem to save between play sessions other than seated mode. Is that a bug?**
 
-No.  I chose not to bake these settings into Cruelty Squad's save files that save other settings because otherwise the saves would become incompatible with saves from the base game.
+If you are on the latest version of the mod after March 11, 2023, then yes this is a bug, please report on Issues as your settings should save.  If you are on an older version, update! On older versions I hadn’t figured out saving VR options without it breaking save compatibility yet.
 
 
 ***
