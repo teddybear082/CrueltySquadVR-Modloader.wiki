@@ -12,7 +12,26 @@ Yes, you can buy on steam: https://store.steampowered.com/app/1388770/Cruelty_Sq
 
 **How do I update if a new update releases and I already installed the VR Mod?**
 
-Download the latest release, unzip it somewhere NOT in the game files, and take just the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.
+This answer will **depend** if you originally installed _before_ or _after_ the 1.0 release.
+
+If you installed _before_ the 1.0 release, then download the latest release, unzip it somewhere NOT in the game files, and take the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder and _cs-vr-mod-xr-tools_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.  Then backup your original crueltysquad.exe somewhere and put the new crueltysquad.exe found in the release zip in your install directory.
+
+If you installed _after_ the 1.0 release, then just download the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder and _cs-vr-mod-xr-tools_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.  
+
+
+***
+
+**Why are you replacing my game.exe?**
+
+So, the VR Mod was crashing a ton, and after a ton of bug hunting we found the only complete fix for crashes was essentially upgrading the entire game to a newer version of the Godot Engine (3.3 --> 3.4).  The new crueltysquad.exe is actually just a build of Godot Engine 3.4 renamed, which then through the magic of the way Godot works just runs the original game files by clicking on it like the original .exe. You can find that build here if you are curious: https://github.com/Gramps/GodotSteam/releases?page=5 (Godot 3.4 - Steamworks 1.52 - GodotSteam 3.11 (Nov 12, 2021 build)).   
+
+***
+
+
+**How do I go back to normal flat screen Cruelty Squad?**
+
+Just remove the VR related mods from your mods folder.
+
 
 ***
 
@@ -40,11 +59,7 @@ Turn on ASW (Oculus) always on at 45 FPS, Steam Reprojection on, or if you have 
 ***
 
 
-**What's the biggest known issue or issues remaining in VR after the 1.4 beta release on March 11, 2023?  What do I do if I find new issues?**
-
-Two biggest issues are (1) random crashing, most often between levels after you have played a few and (2) no two-handed weapon handling.
-
-My next period of time here is going to be working on (1) because it's the biggest thing getting in the way of people's fun, though a lot of people are still having fun with the VR mod. It probably also stops most people from streaming or recording the mod.  If I can handle that, then I'll look at two handed someday, but there are no promises there, may never work.
+**What do I do if I find new issues?**
 
 If you find other issues, report them under the "Issues" tab above on Github, and we will take a look!
 
@@ -105,6 +120,16 @@ Since Vrocker has a free trial and anyway has the same two hour window for refun
 ***
 
 
+
+**What about two handed weapons? And is there manual reload?**
+
+There is no manual reload. To simulate the arcade style of the original game, you hold grip on your weapon controller and point your weapon down to reload.
+
+Right now there are no two handed weapons.  I may look at that someday, but there may be various reasons why that will not work or will be so janky that I would not put it in.
+
+
+***
+
 **Does it support motion controls?**
 
 Yes.
@@ -164,23 +189,22 @@ If you are on the latest version of the mod after March 11, 2023, then yes this 
 
 **I'm getting an error during install. What's going on?**
 
-Typically this happens for one of two reasons. Windows cannot find your powershell to run the install scripts or when you downloaded the mod, you unzipped it in a way that does not work.
+Typically this happens for one of three reasons: (1) Windows cannot find your powershell to run the install scripts or when you downloaded the mod, (2) you unzipped it in a way that does not work or (3) Windows defender is blocking the replacement crueltysquad.exe that is included with the Release1 build and thereafter.
 
 For powershell google about powershell and how to find it on your system then make sure you have Cruelty Squad and the mod installed on a drive that Powershell can access.
 
-For the unzipping error, make sure when you downoload the file and unzip it you choose the option where the contents remain in a folder called "crus-vr-modloader." They should not be just loose files after unzipping. They should also not be in a nested folder structure of two or more "crus-vr-modloader" folders.  See pictures on Github.
+For the unzipping error, make sure when you downoload the file and unzip it you choose the option where the contents remain in a folder called "crus-vr-modloader." They should NOT be just loose files after unzipping. They should also NOT be in a nested folder structure of two or more "crus-vr-modloader" folders.  See pictures on Github.
+
+For Windows defender or similar anti-virus software blocking the replacement .exe respond to any alerts that Windows provides and give it permission to "keep" or "run" the replacement .exe. 
 
 
 ***
 
 
-**This is called a "beta" release, what is your roadmap to get to final release?**
+**What is your roadmap post-release 1.0?**
 
-I'm calling it a "beta" because this game is so huge, with so many mechanics, levels, twists and turns that it is impossible for me to test everything before release.
+My roadmap is basically trying to fix any bugs the community finds, and tweak any movement or implant values / variables that people think need tweaking.
 
-So, my roadmap is basically trying to fix any bugs the community finds, and tweak any movement or implant values / variables that people think need tweaking.
-
-Otherwise there are no other features I presently have planned.
 
 
 ***
@@ -197,4 +221,4 @@ If you enjoy the mod, please write a review on the main game's page noting how m
 
 You should NOT however negatively review the game based on the VR mod since this is my OWN work NOT the original dev's. This would hurt the future of other VR mods for games if it occurred. Give me feedback instead on the Issues page if you hate it. I can take it.
 
-You can also support this mod by supporting Godot, the open source game engine the game and this mod is made with.
+You can also support this mod by supporting Godot Game Engine, the open-source game engine the game and this mod is made with.  Or you can try making your own VR game with Godot and Godot's XR Tools asset and share it with the community!
