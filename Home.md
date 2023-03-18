@@ -19,6 +19,8 @@ If you installed _before_ the 1.0 release, then download the latest release, unz
 If you installed _after_ the 1.0 release, then just download the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder and _cs-vr-mod-xr-tools_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.  
 
 
+Either way, note that I think because of the virtual "handshake" between the mod and steam, it can take up to **FOUR** times clicking on the game for it to start the first time in VR. More than that please report an issue. Also, note that there will be a terminal / command line window in the background while playing, you will see a lot of "ERROR" spam when first running the game or sometimes when scenes are loaded, that is fine.
+
 ***
 
 **Why are you replacing my game.exe?**
