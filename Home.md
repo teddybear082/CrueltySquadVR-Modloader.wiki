@@ -218,8 +218,17 @@ Well you can earn them in the game! But I recognize the game is very difficult. 
 ***
 
 **How can I support this mod?**
+First, you can support the content creators who have covered this mod by subscribing and watching their content! As I find folks doing this, I will add them here:
 
-If you enjoy the mod, please write a review on the main game's page noting how much you enjoyed playing in VR.  If you happened to buy the game to play in VR please say that too.
+* Hoshi82: https://youtu.be/AmDYC9nEou4
+
+* Distant075: https://youtu.be/IGjFWqW7v08
+
+* Cortezj5: https://www.twitch.tv/cortezj5
+
+* StayatHomeDev: https://youtu.be/8U-CWDv9ZGs
+
+Also if you enjoy the mod, you can write a review on the main game's page noting how much you enjoyed playing in VR.  If you happened to buy the game to play in VR you can say that too.
 
 You should NOT however negatively review the game based on the VR mod since this is my OWN work NOT the original dev's. This would hurt the future of other VR mods for games if it occurred. Give me feedback instead on the Issues page if you hate it. I can take it.
 
