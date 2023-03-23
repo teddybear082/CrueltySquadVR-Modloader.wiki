@@ -61,6 +61,14 @@ Turn on ASW (Oculus) always on at 45 FPS, Steam Reprojection on, or if you have 
 ***
 
 
+**I am crashing on load what is going on?**
+
+Try a few times. If it is more than four times it crashes, report an issue. If you have OpenXR Toolkit installed / enabled (for instance if you use it for MSFS2020), then disable / uninstall and see if that fixes your issue. OpenXR Toolkit is not compatible with Godot OpenXR. This fixed a crash on startup for at least one person.
+
+***
+
+
+
 **What do I do if I find new issues?**
 
 If you find other issues, report them under the "Issues" tab above on Github, and we will take a look!
@@ -127,7 +135,7 @@ Since Vrocker has a free trial and anyway has the same two hour window for refun
 
 There is no manual reload. To simulate the arcade style of the original game, you hold grip on your weapon controller and point your weapon down to reload.
 
-Right now there are no two handed weapons.  I may look at that someday, but there may be various reasons why that will not work or will be so janky that I would not put it in.
+Right now there are no two handed weapons.  I am working on having four two handed weapons - the snipers, the transactional rifle, and assault rifle. Should be in the 1.1 Release update.
 
 
 ***
