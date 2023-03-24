@@ -25,7 +25,11 @@ Either way, note that I think because of the virtual "handshake" between the mod
 
 **Why are you replacing my game.exe?**
 
-So, the VR Mod was crashing a ton, and after a ton of bug hunting we found the only complete fix for crashes was essentially upgrading the entire game to a newer version of the Godot Engine (3.3 --> 3.4).  The new crueltysquad.exe is actually just a build of Godot Engine 3.4 renamed, which then through the magic of the way Godot works just runs the original game files by clicking on it like the original .exe. You can find that build here if you are curious: https://github.com/Gramps/GodotSteam/releases?page=5 (Godot 3.4 - Steamworks 1.52 - GodotSteam 3.11 (Nov 12, 2021 build)).   
+So, the VR Mod was crashing a ton, and after a ton of bug hunting we found the only complete fix for crashes was essentially upgrading the entire game to a newer version of the Godot Engine (3.3 --> 3.4).  The new crueltysquad.exe is actually just a build of Godot Engine 3.4 renamed, which then through the magic of the way Godot works just runs the original game files by clicking on it like the original .exe. You can find that build here if you are curious:
+
+[creultysquad.exe] https://github.com/Gramps/GodotSteam/releases/tag/g344-s154-gs3161 (Godot 3.4.4 - Steamworks 1.54 - GodotSteam 3.16.1) (Jun 17, 2022 build) 
+
+[crueltysquad-debug.exe] https://github.com/Gramps/GodotSteam/releases?page=5 (Godot 3.4 - Steamworks 1.52 - GodotSteam 3.11 (Nov 12, 2021 build)).   
 
 ***
 
