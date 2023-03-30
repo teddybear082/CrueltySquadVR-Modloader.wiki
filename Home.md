@@ -10,16 +10,11 @@ Yes, you can buy on steam: https://store.steampowered.com/app/1388770/Cruelty_Sq
 
 ***
 
-**How do I update if a new update releases and I already installed the VR Mod?**
+**How do I update if I already installed the VR Mod?**
 
-This answer will **depend** if you originally installed _before_ or _after_ the 1.0 release.
+Cruelty Squad (the base game) actually updated the week of March 27th! So now everyone installing the 1.1 final release should do the following to update so that it works with the updated game.  Uninstall Cruelty Squad, go to the old install directory in Steamapps/common/CrueltySquad, delete any remaining files as those were from the previous mod, then reinstall Cruelty Squad from Steam.  Download the latest VR mod release (1.1), and install it fresh following normal install instructions on the main page of the mod.
 
-If you installed _before_ the 1.0 release, then download the latest release, unzip it somewhere NOT in the game files, and take the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder and _cs-vr-mod-xr-tools_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.  Then backup your original crueltysquad.exe somewhere and put the new crueltysquad.exe found in the release zip in your install directory.
-
-If you installed _after_ the 1.0 release, then just download the _cs-vr-mod-vr-files_ folder and _cs-scripts-vr-mod_ folder and _cs-vr-mod-xr-tools_ folder from the release, delete the old versions of these folders in your "mods" folder in AppData, and put the new versions of those folders in.  
-
-
-Either way, note that I think because of the virtual "handshake" between the mod and steam, it can take up to **FOUR** times clicking on the game for it to start the first time in VR. More than that please report an issue. Also, note that there will be a terminal / command line window in the background while playing, you will see a lot of "ERROR" spam when first running the game or sometimes when scenes are loaded, that is fine.
+Note that I think because of the virtual "handshake" between the mod and steam, it can take up to **FOUR** times clicking on the game for it to start the first time in VR. More than that please report an issue.  Note that for ALVR/Virtual Desktop / WMR you need to use SteamVR's OpenXR runtime.
 
 ***
 
@@ -113,6 +108,8 @@ However, this VR Mod DOES already incorporate DX's very important armor fix mod,
 
 Also if you find a cool new mod you want to work in VR let me know in the issues tab and I will see if the modder will give me the code so I can put it in the VR version.
 
+**The one exception to this is my new Text-to-Speech NPC mod which is 100% VR compatible and can be found here: https://crus.cc/mod/crus-text-to-speech/**
+
 ***
 
 
@@ -137,7 +134,7 @@ Since Vrocker has a free trial and anyway has the same two hour window for refun
 
 There is no manual reload. To simulate the arcade style of the original game, you hold grip on your weapon controller and point your weapon down to reload.
 
-Right now there are no two handed weapons.  I am working on having four two handed weapons - the snipers, the transactional rifle, and assault rifle. Should be in the 1.1 Release update.
+The Release 1.1 update now has four two-handed weapons: the two snipers, the AR rifle and the Transactional Rifle.
 
 
 ***
@@ -213,9 +210,9 @@ For Windows defender or similar anti-virus software blocking the replacement .ex
 ***
 
 
-**What is your roadmap post-release 1.0?**
+**What is your roadmap post-release 1.1?**
 
-My roadmap is basically trying to fix any bugs the community finds, and tweak any movement or implant values / variables that people think need tweaking.
+Nothing! Should be the final update, unless someone reports a game-breaking bug or I need to update because the base game itself is updated (Please no!).
 
 
 
@@ -237,6 +234,8 @@ First, you can support the content creators who have covered this mod by subscri
 * Cortezj5: https://www.twitch.tv/cortezj5
 
 * StayatHomeDev: https://youtu.be/8U-CWDv9ZGs
+
+* Baconbot: https://www.youtube.com/watch?v=C6uzpybPXIM&t=34s
 
 Also if you enjoy the mod, you can write a review on the main game's page noting how much you enjoyed playing in VR.  If you happened to buy the game to play in VR you can say that too.
 
