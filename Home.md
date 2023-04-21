@@ -204,8 +204,12 @@ For powershell google about powershell and how to find it on your system then ma
 
 For the unzipping error, make sure when you downoload the file and unzip it you choose the option where the contents remain in a folder called "crus-vr-modloader." They should NOT be just loose files after unzipping. They should also NOT be in a nested folder structure of two or more "crus-vr-modloader" folders.  See pictures on Github.
 
-For Windows defender or similar anti-virus software blocking the replacement .exe respond to any alerts that Windows provides and give it permission to "keep" or "run" the replacement .exe. 
+For Windows defender or similar anti-virus software blocking the replacement .exe respond to any alerts that Windows provides and give it permission to "keep" or "run" the replacement .exe. I saw another version of this recently with this error reported:
 
+
+![deniedaccessscreenshot](https://user-images.githubusercontent.com/87204721/233605540-763319c6-aa35-46e5-8e0a-367edeee8bed.png)
+
+In that instance the user had to temporarily disable their antivirus because it was blocking the running of the install script real time.  Then the user was able to install just fine and reenable their virus protection. (Note, everything I'm loading into your .pck and the replacement exe is open source if you have any concerns!)
 
 ***
 
